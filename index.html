@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agrofresh JRV S.A.S. — Hortalizas y frutas frescas de Colombia</title>
+  <meta name="description" content="Productores directos de hortalizas y frutas frescas en Colombia. Más de 100 productos disponibles todo el año.">
+  <link rel="icon" href="img/marca/logo-agrofresh.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="encabezado" id="inicio">
+    <div class="contenedor encabezado__fila">
+      <a href="#inicio" class="marca" aria-label="Agrofresh">
+        <img src="img/marca/logo-agrofresh.webp" alt="" class="marca__logo">
+        <span class="marca__nombre">AGROFRESH</span>
+      </a>
+      <nav class="menu" aria-label="Principal">
+        <a href="#nosotros" data-i18n="nav.nosotros">Nosotros</a>
+        <a href="#cultivos" data-i18n="nav.cultivos">Cultivos</a>
+        <a href="#catalogo" data-i18n="nav.catalogo">Catálogo</a>
+        <a href="#contacto" data-i18n="nav.contacto">Contacto</a>
+      </nav>
+      <div class="idioma" role="group" aria-label="Idioma / Language">
+        <button type="button" data-lang="es" aria-pressed="true">ES</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="portada">
+      <div class="contenedor portada__contenido">
+        <p class="etiqueta" data-i18n="hero.etiqueta">Colombia · Del campo a su cocina</p>
+        <h1 data-i18n="hero.titulo">Productores directos de hortalizas y frutas frescas</h1>
+        <p class="portada__texto" data-i18n="hero.texto">Sin intermediarios y con frescura garantizada. Más de 100 productos disponibles durante todo el año.</p>
+        <div class="portada__botones">
+          <a href="#catalogo" class="boton boton--claro" data-i18n="hero.verCatalogo">Ver catálogo</a>
+          <a href="#" class="boton boton--accion js-whatsapp" data-i18n="hero.whatsapp">Escríbanos por WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion" id="nosotros">
+      <div class="contenedor nosotros">
+        <div>
+          <p class="etiqueta etiqueta--verde" data-i18n="nos.etiqueta">Quiénes somos</p>
+          <h2 data-i18n="nos.titulo">Cultivamos lo que llega a su mesa</h2>
+          <p data-i18n="nos.p1">Agrofresh JRV S.A.S. es una empresa colombiana dedicada a la producción y comercialización de hortalizas y frutas frescas de alta calidad.</p>
+          <p data-i18n="nos.p2">Trabajamos directamente con hoteles, restaurantes y servicios de alimentación, eliminando intermediarios para ofrecer el mejor precio y la mayor frescura en cada entrega.</p>
+        </div>
+        <ul class="pilares">
+          <li class="pilar">
+            <span class="pilar__num">01</span>
+            <h3 data-i18n="pil.1t">Precio directo</h3>
+            <p data-i18n="pil.1d">Sin intermediarios. Usted compra directamente al productor.</p>
+          </li>
+          <li class="pilar">
+            <span class="pilar__num">02</span>
+            <h3 data-i18n="pil.2t">Variedad todo el año</h3>
+            <p data-i18n="pil.2d">Más de 100 productos disponibles en todas las temporadas.</p>
+          </li>
+          <li class="pilar">
+            <span class="pilar__num">03</span>
+            <h3 data-i18n="pil.3t">Aliado confiable</h3>
+            <p data-i18n="pil.3d">Entregas puntuales, pedidos consistentes y precio estable.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="seccion seccion--suave" id="cultivos">
+      <div class="contenedor">
+        <p class="etiqueta etiqueta--verde" data-i18n="cul.etiqueta">Nuestros cultivos</p>
+        <h2 data-i18n="cul.titulo">Del campo de la Sabana de Bogotá</h2>
+        <p class="intro" data-i18n="cul.texto">Cultivo hidropónico de lechugas y campo abierto con gran variedad de hortalizas en Cota, Funza, Mosquera, Sibaté y Tenjo.</p>
+        <div class="galeria" id="galeria"></div>
+      </div>
+    </section>
+
+    <section class="seccion" id="catalogo">
+      <div class="contenedor">
+        <p class="etiqueta etiqueta--verde" data-i18n="cat.etiqueta">Catálogo</p>
+        <h2 data-i18n="cat.titulo">Nuestros productos</h2>
+        <p class="intro" data-i18n="cat.texto">Disponibilidad sujeta a temporada. Consúltenos por su pedido.</p>
+        <div class="filtros">
+          <input type="search" id="buscar" class="buscador" data-i18n-placeholder="cat.buscar" placeholder="Buscar producto…" aria-label="Buscar producto">
+          <div class="chips" id="chips" role="group"></div>
+        </div>
+        <p class="conteo" id="conteo" aria-live="polite"></p>
+        <ul class="productos" id="productos"></ul>
+      </div>
+    </section>
+
+    <section class="seccion seccion--oscura">
+      <div class="contenedor">
+        <p class="etiqueta" data-i18n="como.etiqueta">Cómo trabajamos</p>
+        <h2 data-i18n="como.titulo">De la cosecha a su cocina en menos de un día</h2>
+        <ol class="pasos">
+          <li><span>1</span><p data-i18n="como.1">Recibimos su pedido antes de las 6:00 p.m. del día anterior.</p></li>
+          <li><span>2</span><p data-i18n="como.2">Cosechamos y seleccionamos el producto en la madrugada.</p></li>
+          <li><span>3</span><p data-i18n="como.3">Entregamos fresco en su establecimiento según la ruta acordada.</p></li>
+          <li><span>4</span><p data-i18n="como.4">Precio fijo durante la temporada pactada.</p></li>
+          <li><span>5</span><p data-i18n="como.5">Atención directa por WhatsApp con el equipo productor.</p></li>
+        </ol>
+        <dl class="condiciones">
+          <div><dt data-i18n="cond.dias">Días de entrega</dt><dd data-i18n="cond.diasV">Lunes, miércoles y viernes</dd></div>
+          <div><dt data-i18n="cond.zona">Zona de cobertura</dt><dd data-i18n="cond.zonaV">Bogotá y alrededores · consultas internacionales bienvenidas</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="seccion" id="contacto">
+      <div class="contenedor contacto">
+        <div>
+          <p class="etiqueta etiqueta--verde" data-i18n="con.etiqueta">Contacto</p>
+          <h2 data-i18n="con.titulo">Hablemos de su pedido</h2>
+          <p data-i18n="con.texto">Escríbanos y le respondemos directamente desde el equipo productor.</p>
+          <a href="#" class="boton boton--accion js-whatsapp" data-i18n="con.whatsapp">Escribir por WhatsApp</a>
+        </div>
+        <ul class="datos">
+          <li><span data-i18n="con.wa">WhatsApp</span><a href="#" class="js-whatsapp">+57 312 253 0378</a></li>
+          <li><span data-i18n="con.tel">Teléfono</span><a href="tel:+573134964983">+57 313 496 4983</a></li>
+          <li><span data-i18n="con.correo">Correo</span><a href="mailto:agrofreshjrvsas@gmail.com">agrofreshjrvsas@gmail.com</a></li>
+          <li><span>Instagram</span><a href="https://www.instagram.com/agrofreshjrv.sas/" target="_blank" rel="noopener">@agrofreshjrv.sas</a></li>
+          <li><span data-i18n="con.dir">Local</span><a href="https://www.google.com/maps/search/?api=1&query=Carrera+80+%232-51+Bogot%C3%A1" target="_blank" rel="noopener">Carrera 80 # 2-51, Bodega 26, Local 022 · Bogotá</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie__fila">
+      <span>© <span id="anio"></span> Agrofresh JRV S.A.S. · NIT 901.494.535</span>
+      <span data-i18n="pie.lema">Hortalizas y frutas frescas directo del productor</span>
+    </div>
+  </footer>
+
+  <a href="#" class="flotante js-whatsapp" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.7-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3Z"/></svg>
+  </a>
+
+  <script src="js/productos.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

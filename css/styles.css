@@ -15,7 +15,7 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+html { scroll-behavior: smooth; scroll-padding-top: 88px; }
 body {
   margin: 0;
   font-family: var(--fuente-texto);
@@ -52,9 +52,9 @@ p { margin: 0 0 1em; }
   background: var(--verde-bosque);
   color: var(--blanco);
 }
-.encabezado__fila { display: flex; align-items: center; gap: 1.5rem; min-height: 68px; }
+.encabezado__fila { display: flex; align-items: center; gap: 1.5rem; min-height: 80px; }
 .marca { display: flex; align-items: center; gap: .65rem; text-decoration: none; margin-right: auto; }
-.marca__logo { width: 40px; height: 40px; border-radius: 10px; object-fit: cover; object-position: 50% 18%; }
+.marca__logo { width: 58px; height: 58px; border-radius: 14px; }
 .marca__nombre { font-weight: 600; letter-spacing: .16em; font-size: 1.02rem; }
 .menu { display: flex; gap: 1.6rem; }
 .menu a { text-decoration: none; font-size: .95rem; color: var(--verde-brote); }
